@@ -5,7 +5,7 @@ use args::Commands;
 use casper_binary_port_access::initialize_request_id;
 use clap::Parser;
 use information::handle_information_request;
-use rand::Rng;
+use rand::RngExt;
 use raw::{handle_raw, OutputOption};
 use record::handle_record_request;
 use state::handle_state_request;
